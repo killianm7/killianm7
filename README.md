@@ -4,7 +4,7 @@
 
 💬 Targeting Solutions Engineer / Forward Deployed roles in cybersec / healthcare, and have passion for startups — let's talk!
 
-🌊 Will talk your ear off about music production, skiing, or why Chicago is the best city in the US
+🌊 Love to talk music production, skiing, or why Chicago is the best city in the US
 <!--
 **killianm7/killianm7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
