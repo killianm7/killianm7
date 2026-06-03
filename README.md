@@ -1,14 +1,8 @@
-## Hi there 👋
+🧪 Building at the intersection of ML and "why doesn't this exist yet?"
 
-🧪 Computer Engineer who currently likes to build at the intersection of ML and "why doesn't this exist yet?"
+🧠 Into applied ML, agentic orchestration, and making technical things click for non-technical people
 
-🔭 Currently building SurfGuide.ai — satellite imagery + ML to identify surf spots along any coastline in the world
-
-🧠 Into applied ML, infrastructure-level problem solving, and making technical things click for non-technical people
-
-🎓 Boston University Computer Engineering · Previously a Network & Systems Engineer in healthcare
-
-💬 Targeting Solutions Engineer / Forward Deployed roles in cybersec/healthcare, and have passion for startups — let's talk!
+💬 Targeting Solutions Engineer / Forward Deployed roles in cybersec / healthcare, and have passion for startups — let's talk!
 
 🌊 Will talk your ear off about music production, skiing, or why Chicago is the best city in the US
 <!--
