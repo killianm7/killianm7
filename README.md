@@ -1,10 +1,10 @@
-🧪 Building at the intersection of ML and "why doesn't this exist yet?"
+Building ML and agent projects...
 
-🧠 Into applied ML, agentic orchestration, and making technical things click for non-technical people
+Into making technical things click for non-technical people. 
 
-💬 Targeting Solutions Engineer / Forward Deployed roles in cybersec / healthcare, and have passion for startups — let's talk!
+Looking for Solutions Engineer / Forward Deployed roles in cybersecurity or healthcare. 
 
-🥁 Love to talk music production, skiing, or why Chicago is the best city in the US
+Music production, skiing, and Chicago evangelism on the side.
 <!--
 **killianm7/killianm7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
